@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Allow: /produits/
+
+Disallow: /node_modules/
+Disallow: /dist/
+Disallow: /.git/
+Disallow: /src/
+
+Sitemap: https://neutronafrica.ma/sitemap.xml
